@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T07:11:37.219Z",
+  "generatedAt": "2026-12-14T07:21:08.488Z",
   "contributors": [
     {
       "login": "marcodejongh",
       "name": "Marco de Jongh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1107647?u=63993f18e3d652404c7a04ae91a5f7a505fdef5c&v=4",
       "htmlUrl": "https://github.com/marcodejongh",
-      "pullRequests": 5631,
-      "issues": 1938,
-      "contributions": 7569
+      "pullRequests": 5735,
+      "issues": 2033,
+      "contributions": 7768
     },
     {
       "login": "ES-Alexander",
@@ -33,9 +33,9 @@
       "name": "Jay Harris",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7678024?v=4",
       "htmlUrl": "https://github.com/fallaciousreasoning",
-      "pullRequests": 29,
+      "pullRequests": 32,
       "issues": 1,
-      "contributions": 30
+      "contributions": 33
     },
     {
       "login": "azuttre",
@@ -326,6 +326,15 @@
       "contributions": 1
     },
     {
+      "login": "Jai2501",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52578354?v=4",
+      "htmlUrl": "https://github.com/Jai2501",
+      "pullRequests": 1,
+      "issues": 0,
+      "contributions": 1
+    },
+    {
       "login": "jg-k",
       "name": "Jean-Gregoire Kherian",
       "avatarUrl": "https://avatars.githubusercontent.com/u/31470836?v=4",
@@ -532,5 +541,5 @@
       "url": "https://github.com/hansmrtn"
     }
   ],
-  "privateSponsorCount": 4
+  "privateSponsorCount": 5
 }
