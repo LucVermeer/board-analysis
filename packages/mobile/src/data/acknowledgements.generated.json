@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T07:21:08.488Z",
+  "generatedAt": "2026-12-21T07:09:23.249Z",
   "contributors": [
     {
       "login": "marcodejongh",
       "name": "Marco de Jongh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1107647?u=63993f18e3d652404c7a04ae91a5f7a505fdef5c&v=4",
       "htmlUrl": "https://github.com/marcodejongh",
-      "pullRequests": 5735,
-      "issues": 2033,
-      "contributions": 7768
+      "pullRequests": 5930,
+      "issues": 2061,
+      "contributions": 7991
     },
     {
       "login": "ES-Alexander",
@@ -33,18 +33,18 @@
       "name": "Jay Harris",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7678024?v=4",
       "htmlUrl": "https://github.com/fallaciousreasoning",
-      "pullRequests": 32,
+      "pullRequests": 38,
       "issues": 1,
-      "contributions": 33
+      "contributions": 39
     },
     {
       "login": "azuttre",
       "name": "Helter Skilter",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3766782?u=9f484b4611ad060ec18326e2a53fd044b1ee9b1a&v=4",
       "htmlUrl": "https://github.com/azuttre",
-      "pullRequests": 27,
+      "pullRequests": 28,
       "issues": 2,
-      "contributions": 29
+      "contributions": 30
     },
     {
       "login": "gardaholm",
@@ -89,6 +89,15 @@
       "htmlUrl": "https://github.com/lilylilylily123",
       "pullRequests": 6,
       "issues": 0,
+      "contributions": 6
+    },
+    {
+      "login": "Spikeystrike",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45663981?v=4",
+      "htmlUrl": "https://github.com/Spikeystrike",
+      "pullRequests": 5,
+      "issues": 1,
       "contributions": 6
     },
     {
@@ -218,15 +227,6 @@
       "contributions": 2
     },
     {
-      "login": "Spikeystrike",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45663981?v=4",
-      "htmlUrl": "https://github.com/Spikeystrike",
-      "pullRequests": 2,
-      "issues": 0,
-      "contributions": 2
-    },
-    {
       "login": "Stevie-Ray",
       "name": "Stevie-Ray Hartog",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5747715?u=a115ed824673a80e1d66b83ae63e635f9472a90f&v=4",
@@ -252,6 +252,15 @@
       "pullRequests": 1,
       "issues": 1,
       "contributions": 2
+    },
+    {
+      "login": "6639835",
+      "name": "Justin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/138700876?u=b6cb20f10af28dfe38d2736df78bd6186a88577b&v=4",
+      "htmlUrl": "https://github.com/6639835",
+      "pullRequests": 1,
+      "issues": 0,
+      "contributions": 1
     },
     {
       "login": "AitorBarrutia",
@@ -287,6 +296,15 @@
       "htmlUrl": "https://github.com/axelperschmann",
       "pullRequests": 1,
       "issues": 0,
+      "contributions": 1
+    },
+    {
+      "login": "babatofrancesco-stack",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/370378412?v=4",
+      "htmlUrl": "https://github.com/babatofrancesco-stack",
+      "pullRequests": 0,
+      "issues": 1,
       "contributions": 1
     },
     {
@@ -327,11 +345,20 @@
     },
     {
       "login": "Jai2501",
-      "name": null,
+      "name": "Jai Lulla",
       "avatarUrl": "https://avatars.githubusercontent.com/u/52578354?v=4",
       "htmlUrl": "https://github.com/Jai2501",
       "pullRequests": 1,
       "issues": 0,
+      "contributions": 1
+    },
+    {
+      "login": "jbperrin88",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11284940?u=f9893826dc8fb981b4ae02ab9ad91edcbab938e1&v=4",
+      "htmlUrl": "https://github.com/jbperrin88",
+      "pullRequests": 0,
+      "issues": 1,
       "contributions": 1
     },
     {
@@ -456,6 +483,15 @@
       "name": "Sam Roehrich",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26787961?u=3a62179e459a45ca215efc7eb2cfac496e205420&v=4",
       "htmlUrl": "https://github.com/SamRoehrich",
+      "pullRequests": 1,
+      "issues": 0,
+      "contributions": 1
+    },
+    {
+      "login": "seunggabi",
+      "name": "Seunggabi Kim",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8468371?u=f8e1206cd036b61a7112ae6621f8cd5d24ea4160&v=4",
+      "htmlUrl": "https://github.com/seunggabi",
       "pullRequests": 1,
       "issues": 0,
       "contributions": 1
